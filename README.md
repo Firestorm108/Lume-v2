@@ -1,6 +1,7 @@
 # Lume-v2
 A cyan / 465nm laser gun made with the NUBM3A laser diode array. Made to resemble the Aperture Laboratories Portal Gun.
 
+<img width="2160" height="1051" alt="portal gun image" src="https://github.com/user-attachments/assets/f53bf034-39e7-4b92-a0ed-50d9663228ed" />
 
 <h1>Laser Safety</h1>
 
