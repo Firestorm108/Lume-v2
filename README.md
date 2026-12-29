@@ -70,4 +70,5 @@ A cyan / 465nm laser gun made with the NUBM3A laser diode array. Made to resembl
 
 ---
 Taxes: ~$50
+
 **Estimated Total:** $533
