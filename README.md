@@ -69,5 +69,5 @@ A cyan / 465nm laser gun made with the NUBM3A laser diode array. Made to resembl
 | CPU Cooler 4 Pipes 3 Pin | $22.00 | [AliExpress](https://www.aliexpress.us/item/3256806868756420.html) |
 
 ---
-
-**Estimated Total:** $483.37
+Taxes: ~$50
+**Estimated Total:** $533
