@@ -24,6 +24,7 @@ A cyan / 465nm laser gun made with the NUBM3A laser diode array. Made to resembl
 
 # PCB
 <img width="609" height="881" alt="Screenshot 2026-12-29 at 1 27 20 PM" src="https://github.com/user-attachments/assets/c94f5181-0f75-444e-92c3-7b132ddea528" />
+
 # Schematic
 <img width="1657" height="1144" alt="Screenshot 2026-12-29 at 1 28 02 PM" src="https://github.com/user-attachments/assets/502bacd4-b19d-4cca-8ed0-32cb504fa702" />
 
